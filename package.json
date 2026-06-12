@@ -1,0 +1,12 @@
+{
+  "name": "kindness-generator",
+  "version": "1.0.0",
+  "description": "Random Acts of Kindness Generator",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

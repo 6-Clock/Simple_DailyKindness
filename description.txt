@@ -1,0 +1,23 @@
+5. 🌱 Random Acts of Kindness Generator
+
+A simple app that suggests one small act of kindness per day (smile at a stranger, call a friend, etc.) with a "done!" button that tracks your streak. 
+Easy to build, uplifting theme — fits "Hacking for Good" perfectly.
+
+
+Random Acts of Kindness Generator is a simple web app with one core loop:
+
+Every day, it shows you one small act of kindness to do — things like "Call a friend you haven't spoken to in a while" or 
+"Leave a kind note for a neighbor." Just one, nothing overwhelming.
+You click a "Done!" button once you've completed it. The app records that you did it today.
+It tracks your streak — how many days in a row you've completed an act of kindness. That small number is the main motivator to keep coming back.
+The suggestion resets the next day with a new random act, so it stays fresh.
+
+That's genuinely it. The whole app is just: a kindness suggestion + a done button + a streak counter. No login, no backend, no database — 
+everything lives in the browser's memory. It's small enough to build in a day but meaningful enough to demo at a hackathon.
+
+
+
+You create a list of act of kindness or find one free api online
+
+html with css
+and basic typescript

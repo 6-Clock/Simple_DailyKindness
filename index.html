@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Kindness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="logo">💚</div>
+      <h1>Daily Kindness</h1>
+      <p class="tagline">One small act. One big difference.</p>
+    </header>
+
+    <main>
+      <div class="streak-card" id="streakCard">
+        <span class="streak-icon" id="streakIcon">🔥</span>
+        <div class="streak-info">
+          <span class="streak-count" id="streakCount">0</span>
+          <span class="streak-label">day streak</span>
+        </div>
+        <div class="streak-msg" id="streakMsg">Start your streak today!</div>
+      </div>
+
+      <div class="act-card" id="actCard">
+        <p class="act-label">Today's act of kindness</p>
+        <p class="act-text" id="actText">Loading...</p>
+        <p class="date-label" id="dateLabel"></p>
+      </div>
+
+      <button class="done-btn" id="doneBtn">
+        <span class="done-icon">✓</span>
+        <span class="done-text">Done!</span>
+      </button>
+
+      <div class="done-message" id="doneMessage">
+        <span class="done-msg-icon">🎉</span>
+        <p>Amazing! You made someone's day. Come back tomorrow for a new act.</p>
+      </div>
+    </main>
+
+    <footer>
+      <p>Small acts, big impact.</p>
+    </footer>
+  </div>
+
+  <div class="confetti-container" id="confettiContainer"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
